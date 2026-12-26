@@ -1,0 +1,16 @@
+set_name:
+  fields:
+    mac:
+      required: true
+      example: "AA:BB:CC:DD:EE:FF"
+      selector:
+        text:
+    name:
+      required: true
+      example: "Wohnzimmer-Lampe"
+      selector:
+        text:
+    config_entry_id:
+      selector:
+        config_entry:
+          integration: fritz

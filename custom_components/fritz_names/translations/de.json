@@ -1,0 +1,7 @@
+{
+  "config": {"step": {"user": {"title": "FRITZ!Box Gerätenamen", "description": "Nutzt die Verbindung von FRITZ!Box Tools."}}},
+  "services": {"set_name": {"name": "Gerät umbenennen", "description": "Ändert den Namen eines Netzwerkgeräts in der FRITZ!Box.", "fields": {
+    "mac": {"name": "MAC-Adresse", "description": "Hardwareadresse des Geräts."},
+    "name": {"name": "Name", "description": "Buchstaben, Ziffern und Bindestriche."},
+    "config_entry_id": {"name": "FRITZ!Box", "description": "Nur nötig, wenn mehrere FRITZ!Boxen eingerichtet sind."}}}}
+}
